@@ -60,7 +60,7 @@ As credenciais da AWS são lidas pela cadeia padrão do SDK (variáveis de ambie
 ```
 ├── server.js          # Express, Socket.IO, regras do jogo e envio ao SQS
 └── public/
-    └── index.html     # tela do jogo (canvas, placar e controles)
+    └── index.html     # tela do jogo: labirinto, placar e registro de eventos
 ```
 
 ---
